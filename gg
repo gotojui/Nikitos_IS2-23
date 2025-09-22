@@ -1,0 +1,33 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApp1
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+       
+            Console.Write("Введите значение a (a < b): ");
+            int a = int.Parse(Console.ReadLine());
+
+            Console.Write("Введите значение b (a < b): ");
+            int b = int.Parse(Console.ReadLine());
+
+            if (a >= b)
+            {
+                Console.WriteLine("Ошибка: a должно быть меньше b.");
+                return;
+            }
+
+            Console.WriteLine("Таблица степеней двойки от 2^{0} до 2^{1}:", a, b);
+            for (int i = a; i <= b; i++)
+            {
+                Console.WriteLine("2^{0} = {1}", i, Math.Pow(2, i));
+            }
+        }
+    }
+}
